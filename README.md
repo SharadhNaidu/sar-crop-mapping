@@ -1,5 +1,7 @@
 # sar-crop-mapping
 
+**Write-up:** [Cropland from radar alone](https://sharadh.blog/writing/cropland-from-radar-alone/), on sharadh.blog.
+
 ## Notebook 1 : primary-capella - MSE : 739.246
 About: uses the competition's capella x-band radar as the main dataset (70% of the answer), with a little help from public Sentinel-1 radar (30%). The Capella part is the simple physical rule  a patch of land is "farmed" if it's not water (radar-dark), not a building (rough texture), and changes across the four dates (crops grow and get harvested; roads and rooftops don't). capella can only see 4 dates and misses some villages, so sentinel-1's denser season and full coverage gently adjust the pattern between villages .
 
